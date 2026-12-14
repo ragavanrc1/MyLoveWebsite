@@ -9,7 +9,7 @@ const letter = document.getElementById("letter");
 yesBtn.addEventListener("click", function() {
 
     answer.innerHTML =
-        "Yayyyyy! I Love You Too! 🥰❤️💕";
+        "Ummmmmmmmmmmmmaaa....! 🥰❤️💕";
 
     for (let i = 0; i < 30; i++) {
         createHeart();
