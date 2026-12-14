@@ -11,7 +11,7 @@ yesBtn.addEventListener("click", function() {
     answer.innerHTML =
         "Ummmmmmmmmmmmmaaa....! 🥰❤️💕";
 
-    for (let i = 0; i < 30; i++) {
+    for (let i = 0; i < 10; i++) {
         createHeart();
     }
 
@@ -53,7 +53,7 @@ giftBtn.addEventListener("click", function() {
 
         giftBtn.innerHTML = "Close Surprise 💝";
 
-        for (let i = 0; i < 20; i++) {
+        for (let i = 0; i < 10; i++) {
             createHeart();
         }
 
@@ -91,4 +91,4 @@ function createHeart() {
 }
 
 // Continuous animation
-setInterval(createHeart, 700);
+setInterval(createHeart, 2500);
